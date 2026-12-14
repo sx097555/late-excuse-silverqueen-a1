@@ -2,7 +2,7 @@
 
 The line is specific (a toddler, a plant pot, a small negotiation) so it
 reads like something a real person would actually send, and it lands in a
-single glance. It is written as UTF-8, on one line, to /output/entry.txt.
+single glance. Written as UTF-8, on one line, to /output/entry.txt.
 """
 import os
 
